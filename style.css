@@ -3,9 +3,3 @@ h1{font-size:1.8rem;margin-bottom:.2em}h2{font-size:1.2rem;margin-top:1.8em}
 a{color:#0b5cad}nav{margin-bottom:24px;font-size:.95rem}nav a{margin-right:16px}
 .meta{color:#555}footer{margin-top:40px;font-size:.85rem;color:#666;border-top:1px solid #ddd;padding-top:16px}
 @media (prefers-color-scheme:dark){body{background:#0D1117;color:#e6e6e6}a{color:#6cb6ff}.meta,footer{color:#aaa}footer{border-color:#333}}
-.hero{text-align:center;margin-bottom:8px}.hero h1{font-size:2rem;line-height:1.25}
-.appicon{border-radius:20px}.lead{font-size:1.1rem}
-.cta{display:inline-block;background:#0E2A47;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:12px}
-.shots{display:flex;gap:12px;overflow-x:auto;padding:8px 0 16px;scroll-snap-type:x mandatory}
-.shots img{flex:0 0 auto;width:200px;height:auto;border-radius:16px;scroll-snap-align:start;box-shadow:0 2px 10px rgba(0,0,0,.15)}
-@media (prefers-color-scheme:dark){.cta{background:#6cb6ff;color:#0D1117}}
